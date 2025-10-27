@@ -1,8 +1,6 @@
 
 
-### 1. Protótipo e Mapa de Navegação
-
-# Protótipo e Mapa de Navegação
+# 1. Protótipo e Mapa de Navegação
 
 ## Protótipo
 O design da aplicação foi desenvolvido no **Figma**, com base nas diretrizes de interface do Android.  
