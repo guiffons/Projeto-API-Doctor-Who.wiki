@@ -1,1 +1,0 @@
-Descrição visual de como funcionara o protótipo
