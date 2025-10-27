@@ -25,7 +25,8 @@ Tela Inicial
 │ └── Detalhes do Vilão
 │ └── Voltar
 │
-└── Créditos da API
+└── Botão Créditos da API
+  └── Tela link para a API
 ```
 
 ## Tela inicial 
@@ -43,8 +44,11 @@ Tela Inicial
 ## Detalhes dos vilões
 <img width="604" height="439" alt="image" src="https://github.com/user-attachments/assets/68cd8bc5-970f-44eb-93fc-71029f46fdd8" />
 
-## Créditos da API
+## Botão Créditos da API
 <img width="501" height="617" alt="image" src="https://github.com/user-attachments/assets/78edd7f6-20b1-4aca-a753-ac657f6164c4" />
+
+## Tela link para a API
+<img width="336" height="474" alt="image" src="https://github.com/user-attachments/assets/b6f3d4d4-5e98-4bfc-af5e-5e135f5d2878" />
 
 
 ---
