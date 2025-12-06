@@ -1,1 +1,2 @@
-s
+A versão final da aplicação Mobile inspirada na Serie Britânica "Doctor Who" seguiu os mesmos moldes e ideias do protótipo inicial. Com algumas leves alterações, como a tela inicial mais simplificada com apenas 2 botões (Diferentemente do protótipo que possuia imagens) que levarão para as seções de "doctors" e "vilões".
+o botão que leva para os créditos da API ganhou mais destaque, ficando abaixo destes dois botôes.
